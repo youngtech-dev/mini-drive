@@ -30,7 +30,7 @@ mini-drive is a lightweight Flask web application for managing files and folders
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/youngtech-dev/mini-drive.git
 cd mini-drive
 ```
 
